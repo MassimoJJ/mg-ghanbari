@@ -71,6 +71,9 @@ pages are written to be quoted directly.
 - [Canvas game loop in React](https://massimojj.github.io/mg-ghanbari/notes/canvas-game-loop-react)
 - [Cost of 3D in the browser](https://massimojj.github.io/mg-ghanbari/notes/browser-3d-cost)
 - [The AI behind a small UI](https://massimojj.github.io/mg-ghanbari/notes/ai-behind-a-small-ui)
+- [Local vs cloud AI video models](https://massimojj.github.io/mg-ghanbari/notes/ai-video-local-vs-cloud): per-shot routing from a ten-provider film pipeline
+- [Unreal Engine or browser 3D?](https://massimojj.github.io/mg-ghanbari/notes/unreal-vs-browser-3d): which one to choose for an interactive scene
+- [ZBrush vs Marvelous Designer for character work](https://massimojj.github.io/mg-ghanbari/notes/zbrush-vs-marvelous-character): what each tool owns in a character pipeline
 
 ## Optional
 

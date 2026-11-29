@@ -169,3 +169,21 @@ URL: https://massimojj.github.io/mg-ghanbari/notes/motion-matching-mobile
 Form first, then the brow and the jaw carrying the expression — what a sculpt actually needs before any detail pass, and what it never needs.
 
 URL: https://massimojj.github.io/mg-ghanbari/notes/zbrush-head-study
+
+### Local vs cloud AI video models — notes from a ten-provider film pipeline | MG Ghanbari
+
+Route per shot, not per film: what stays on a local GPU, what goes to a cloud model, and why retry is a design decision.
+
+URL: https://massimojj.github.io/mg-ghanbari/notes/ai-video-local-vs-cloud
+
+### Unreal Engine or browser 3D? — a decision note from shipped work | MG Ghanbari
+
+Loading budgets, control schemes and what the visitor actually sees when choosing between a real-time engine and a browser scene.
+
+URL: https://massimojj.github.io/mg-ghanbari/notes/unreal-vs-browser-3d
+
+### ZBrush vs Marvelous Designer for character work | MG Ghanbari
+
+Where the sculpt ends and the cloth begins, the order that works, and what breaks when the two are swapped.
+
+URL: https://massimojj.github.io/mg-ghanbari/notes/zbrush-vs-marvelous-character
